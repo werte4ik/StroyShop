@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import {ChevronDown} from "lucide-react"
+import { publicAsset } from "../publicAsset.js"
 const Header = () =>{
     const [Hover,setHover] = useState(false)
 
@@ -35,7 +36,7 @@ const Header = () =>{
                 <Link to = ""><span>✉ sale@msnab.spb.ru</span></Link>
                 <Link className="social-link" to="https://t.me/sb_c_ru" target="_blank" rel="nofollow" aria-label="Telegram">
                     <img
-                        src="/telegram-svgrepo-com.svg"
+                        src={publicAsset("telegram-svgrepo-com.svg")}
                         alt="Telegram"
                         width={32}
                         height={32}

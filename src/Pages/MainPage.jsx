@@ -1,38 +1,39 @@
 import { useEffect, useState } from "react"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 import { Link } from "react-router-dom"
+import { publicAsset } from "../publicAsset.js"
 
 const slides = [
     {
-        image: "/slide-1.jpg",
+        image: publicAsset("slide-1.jpg"),
         title: "Швонарезчики",
         text: "Бензиновые и электрические резчики швов по бетону и асфальту",
     },
     {
-        image: "/slide-2.jpg",
+        image: publicAsset("slide-2.jpg"),
         title: "Строительное оборудование",
         text: "Надежные инструменты для профессиональных строительных работ",
     },
     {
-        image: "/slide-3.jpg",
+        image: publicAsset("slide-3.jpg"),
         title: "Оборудование и материалы",
         text: "Все необходимое для ремонта и строительства в одном месте",
     },
 ]
 
 const popularCategories = [
-    { title: "Площадочные вибраторы", image: "/slide-1.jpg", href: "/catalog/vibrators" },
-    { title: "Глубинные вибраторы для бетона", image: "/slide-2.jpg", href: "/catalog/deep-vibrators" },
-    { title: "Фиксаторы арматуры", image: "/slide-3.jpg", href: "/catalog/rebar-spacers" },
-    { title: "Бадьи для бетона", image: "/slide-1.jpg", href: "/catalog/concrete-buckets" },
-    { title: "Высокочастотные погружные вибраторы", image: "/slide-2.jpg", href: "/catalog/high-frequency-vibrators" },
-    { title: "Кабель 220V и провод ПНСВ для прогрева бетона", image: "/slide-3.jpg", href: "/catalog/heating-cable" },
-    { title: "Станции для прогрева бетона", image: "/slide-1.jpg", href: "/catalog/heating-stations" },
-    { title: "Виброрейки для бетона", image: "/slide-2.jpg", href: "/catalog/screeds" },
-    { title: "Тачки", image: "/slide-3.jpg", href: "/catalog/wheelbarrows" },
-    { title: "Бензогенераторы", image: "/slide-1.jpg", href: "/catalog/generators" },
-    { title: "Станки для арматуры", image: "/slide-2.jpg", href: "/catalog/rebar-machines" },
-    { title: "Пистолеты строительные", image: "/slide-3.jpg", href: "/catalog/construction-tools" },
+    { title: "Площадочные вибраторы", image: publicAsset("slide-1.jpg"), href: "/catalog/vibrators" },
+    { title: "Глубинные вибраторы для бетона", image: publicAsset("slide-2.jpg"), href: "/catalog/deep-vibrators" },
+    { title: "Фиксаторы арматуры", image: publicAsset("slide-3.jpg"), href: "/catalog/rebar-spacers" },
+    { title: "Бадьи для бетона", image: publicAsset("slide-1.jpg"), href: "/catalog/concrete-buckets" },
+    { title: "Высокочастотные погружные вибраторы", image: publicAsset("slide-2.jpg"), href: "/catalog/high-frequency-vibrators" },
+    { title: "Кабель 220V и провод ПНСВ для прогрева бетона", image: publicAsset("slide-3.jpg"), href: "/catalog/heating-cable" },
+    { title: "Станции для прогрева бетона", image: publicAsset("slide-1.jpg"), href: "/catalog/heating-stations" },
+    { title: "Виброрейки для бетона", image: publicAsset("slide-2.jpg"), href: "/catalog/screeds" },
+    { title: "Тачки", image: publicAsset("slide-3.jpg"), href: "/catalog/wheelbarrows" },
+    { title: "Бензогенераторы", image: publicAsset("slide-1.jpg"), href: "/catalog/generators" },
+    { title: "Станки для арматуры", image: publicAsset("slide-2.jpg"), href: "/catalog/rebar-machines" },
+    { title: "Пистолеты строительные", image: publicAsset("slide-3.jpg"), href: "/catalog/construction-tools" },
 ]
 
 const MainPage = () => {

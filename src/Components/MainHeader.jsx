@@ -1,6 +1,7 @@
 import { useState } from "react"
 import {UserRound,List,Heart,ShoppingBasket,LayoutGrid} from "lucide-react"
 import { Link } from "react-router-dom"
+import { publicAsset } from "../publicAsset.js"
 const categories = [
     "Распродажа",
     "Виброоборудование",
@@ -21,7 +22,7 @@ const MainHeader = (props) => {
         <section className="main-header">
             <div className="mainheader">
                 <Link to="/" className="mainheader-brand" aria-label="На главную">
-                    <img src="/Logo1.jpeg" alt="Логотип Монолит" className="mainheader-logo" />
+                    <img src={publicAsset("Logo1.jpeg")} alt="Логотип Монолит" className="mainheader-logo" />
                 </Link>
 
                 <div className="mainheader-description">
